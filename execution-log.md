@@ -762,3 +762,12 @@
 - Outcome: digest sent with 2 items (below the usual 3-6 target; genuinely new/notable items were scarce this cycle, declined to pad with recycled or weak-fit items).
 - Slack webhook response: "ok", HTTP 200 (success).
 - No errors encountered.
+
+## Run: 2026-12-01 (manual/interactive invocation)
+- History file existed (last entry 2026-11-27) — used normal 24-48hr search window.
+- Searched: govtech/low-code vendor news, AI-in-gov features across eJustice/Social Protection/PFM/M&E, analyst commentary, donor/dev-bank sources, for window ~2026-11-27 through 2026-12-01.
+- Candidates surfaced: ~12 (Andhra Pradesh Legal AI Stack, Uganda National Social Registry, FAMCare AI preview, Pega/Appian settlement, Digital India Corp AI tender, Canada federal AI register, America.gov fraud-report button, UN Smart Cities AI toolbox, World Bank/ADB PFM items already reported previously, unverifiable DOL/Deloitte $2.1B fraud-recovery figure, Gartner/Forrester low-code reports already dated prior months).
+- Survived filtering: 5 (genuinely new, clearly tied to the four verticals or direct govtech low-code/AI vendor competitive landscape; discarded items that duplicated prior history, were too tangential to the four verticals, or had unverifiable figures).
+- Outcome: digest sent (5 items).
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none. Note: could not independently verify a widely-surfaced "$2.1B DOL/Deloitte AI fraud recovery" figure via direct search, so it was excluded rather than reported.

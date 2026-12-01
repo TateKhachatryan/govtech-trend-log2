@@ -91,3 +91,8 @@
 2026-11-25 | Pega/HarrisX survey: UK public backs AI in government services but demands transparency and human oversight | https://www.comparethecloud.net/news/uk-public-backs-ai-in-government-services-but-wants-a-human-to-decide-pega-research-finds
 2026-11-27 | UAE's GPSSA launches integrated AI platform unifying 7TB of pension and social-insurance data | https://www.wam.ae/en/article/c3fmasl-gpssa-develops-platform-integrating-seven
 2026-11-27 | Investigation finds undisclosed AI use disrupted 25+ court cases in England & Wales in 2026 | https://superpowerdaily.com/posts/investigation-finds-ai-misuse-in-at-least-25-court-cases-in-england-and-wales
+2026-12-01 | Andhra Pradesh unveils statewide "Legal AI Stack" for litigation management (₹27cr RailTel contract) | https://www.medianama.com/2026/11/223-andhra-pradesh-legal-ai-plan-tender-promises-leaves-out/
+2026-12-01 | Uganda launches $12M National Social Registry to fix fragmented beneficiary data | https://nilepost.co.ug/news/391273/govt-launches-shs45bn-national-social-registry-to-identify-vulnerable-households
+2026-12-01 | FAMCare previews agency-configurable AI layer for human-services case management (Q1 2027) | https://www.famcare.net/famcare-ai/
+2026-12-01 | Pegasystems and Appian settle Massachusetts defamation/false-advertising case on eve of trial | https://mlq.ai/news/pegasystems-and-appian-settle-their-boston-case-on-the-eve-of-trial/
+2026-12-01 | Digital India Corporation tenders for AI-powered omnichannel citizen-services platform | https://www.medianama.com/2026/11/223-government-ai-platform-automate-services/
