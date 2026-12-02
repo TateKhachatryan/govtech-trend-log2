@@ -771,3 +771,12 @@
 - Outcome: digest sent (5 items).
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none. Note: could not independently verify a widely-surfaced "$2.1B DOL/Deloitte AI fraud recovery" figure via direct search, so it was excluded rather than reported.
+
+## Run: 2026-12-02 12:xx (manual/interactive)
+- History file existed (last entry 2026-12-01) -> used normal 24-48h search window.
+- Searched: low-code/no-code govtech + AI vendor news (Appian/Pega/Mendix/OutSystems/Power Platform/ServiceNow/Salesforce), eJustice/AI judiciary case management, social protection/benefits AI platforms, World Bank/ADB/UNDP PFM & M&E digital/AI developments, general gov AI agent/chatbot launches.
+- Candidates found: ~10 (Salesforce Missionforce Foundry, Shenzhen Courts AI agents, FEMA fraud-detection RFI, South Korea public AI service, Appian investor-conference note, CMS fraud-savings update, America.gov fraud-reporting feature, Federal judge AI courtroom ban incident, World Bank WDR2026 M&E spotlight, GovTech Bootcamp Seoul).
+- Survived filtering (new + notable + not already in history): 4 — Salesforce Missionforce Foundry, Shenzhen Courts AI adjudication agents, FEMA AI fraud-detection RFI, South Korea public AI service. Rest discarded as duplicates/recycled of prior entries (CMS, America.gov) or not clearly platform/vertical-relevant news (judge-ban incident, investor-conference notice, WDR2026 reiteration, bootcamp event).
+- Outcome: digest sent (4 items).
+- Slack webhook response: HTTP 200, body "ok" (success).
+- No errors encountered.

@@ -96,3 +96,7 @@
 2026-12-01 | FAMCare previews agency-configurable AI layer for human-services case management (Q1 2027) | https://www.famcare.net/famcare-ai/
 2026-12-01 | Pegasystems and Appian settle Massachusetts defamation/false-advertising case on eve of trial | https://mlq.ai/news/pegasystems-and-appian-settle-their-boston-case-on-the-eve-of-trial/
 2026-12-01 | Digital India Corporation tenders for AI-powered omnichannel citizen-services platform | https://www.medianama.com/2026/11/223-government-ai-platform-automate-services/
+2026-12-02 | Salesforce launches Missionforce Foundry, a sovereign AI platform for classified/air-gapped government workloads | https://siliconangle.com/2026/12/01/855889/
+2026-12-02 | Shenzhen Courts' AI-Assisted Adjudication System adds two new agents, now covers 700,000+ cases | https://www.intelligentcio.com/apac/2026/12/01/shenzhen-courts-leverages-ai-to-drive-native-transformation-of-judicial-work/
+2026-12-02 | FEMA issues RFI for a multivendor AI fraud-detection proof of concept | https://www.hstoday.us/subject-matter-areas/emergency-preparedness/fema-seeks-ai-tools-for-fraud-risk-proof-of-concept/
+2026-12-02 | South Korea to launch nationwide public AI service on Dec 15, covering tax and government-certificate help | https://whtc.com/2026/12/01/south-korea-to-introduce-public-ai-service-on-december-15-minister-says/
