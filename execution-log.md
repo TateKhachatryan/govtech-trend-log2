@@ -791,3 +791,12 @@
 - Slack webhook response: "ok", HTTP 200 (success).
 - Temp payload file /tmp/trend-slack-message.txt created and deleted as required.
 - No errors encountered.
+
+## Run: 2026-12-04 (manual/interactive)
+- History file existed (last entry 2026-12-03) -> used normal 24-48h search window.
+- Searched: govtech/vendor low-code news (Appian, Pega, OutSystems, Mendix, Power Platform, ServiceNow, Salesforce), AI-in-gov across eJustice/Social Protection/PFM/M&E, analyst reports, donor/dev-bank sources (World Bank, ADB, UN).
+- Candidate items found: ~10-12 surfaced across searches.
+- Survived filtering (new + not duplicate + notable): 2 (both eJustice). Several candidates discarded as duplicates of items already in reported-history.md (e.g. Salesforce Missionforce Foundry, Pega FedRAMP Class D, India Samajik Sahayak/SAMAVESH, US Treasury Fraud.gov) or as stale/old news resurfacing in search (ServiceNow Autonomous Workforce from March 2026, Lebanon WB $350M from Jan/Feb 2026, LA Courts "Learned Hand" pilot from Feb/March 2026, Mendix Maia from March 2026).
+- Outcome: digest sent with 2 items (Microsoft/LSC AI legal aid pilot; UK MoJ reoffending-predictor AI tools disclosure) + a note that no new Social Protection/PFM/M&E items surfaced.
+- Slack webhook response: HTTP 200, body "ok" (success).
+- Errors: none.
