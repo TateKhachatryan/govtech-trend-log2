@@ -800,3 +800,13 @@
 - Outcome: digest sent with 2 items (Microsoft/LSC AI legal aid pilot; UK MoJ reoffending-predictor AI tools disclosure) + a note that no new Social Protection/PFM/M&E items surfaced.
 - Slack webhook response: HTTP 200, body "ok" (success).
 - Errors: none.
+
+## Run: 2026-12-07 (manual/interactive run)
+- History file existed (last entry 2026-12-04), so used normal ~24-48h window per prompt rules; in practice searched back to last reported date (~3 days) given the gap since prior run.
+- Searched: govtech/vendor news (Appian, Pega, OutSystems, Mendix, ServiceNow, Microsoft Power Platform), AI-in-gov features across eJustice/Social Protection/PFM/M&E, analyst commentary (Gartner MQ), and donor sources (World Bank, ADB).
+- Candidates found: ~15-20 across searches (Gartner MQ for AI-Augmented Low-Code, HMRC-Quantexa, Appian/Pega investor-conference items, Indonesia Digital Perlinsos update, Pakistan National E-Justice Portal, Ghana e-Justice Plus, ServiceNow+AWS AgentCore, Agentic Defense Solutions/Carahsoft ARIA, World Bank GovTech AI Bootcamp Seoul, various fraud-detection/tax-AI stories).
+- Filtered out: items already in history or clearly recycled/same-story updates (Indonesia Perlinsos, Shenzhen Courts, Pakistan FBR), stale items outside window (Gartner MQ published Sept 28; HMRC-Quantexa from May 2026), investor-relations/stock-price noise (Appian, Pega conference/insider-trading items), and one item (Pakistan National E-Justice Portal via nextgen.pk) skipped for lacking a clear primary-source date/verifiable origin.
+- Survived filtering: 4 items (Ghana e-Justice Plus; ServiceNow AI agent governance + AWS AgentCore; Agentic Defense Solutions/Carahsoft ARIA; World Bank/Korea GovTech AI Bootcamp Seoul).
+- Outcome: sent a digest (4 items) to Slack.
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none.
