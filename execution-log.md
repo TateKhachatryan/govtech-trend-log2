@@ -810,3 +810,12 @@
 - Outcome: sent a digest (4 items) to Slack.
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none.
+
+## Run: 2026-12-08 12:02 (local)
+- History file existed; used normal ~24-48h search window.
+- Searched: low-code/no-code govtech platforms (Appian, Pega, OutSystems, Mendix, Power Platform, ServiceNow), AI features across eJustice/Social Protection/PFM/M&E, analyst commentary (Gartner BOAT MQ - too old, already superseded), donor/dev-bank sources (World Bank, ADB, UNDP tenders).
+- Candidates surfaced: ~15-20 (many were stale/already-reported: Samajik Sahayak chatbot already in history 12-03; Indonesia Perlinsos facial-recognition detail judged duplicate of 11-12 entry; OutSystems Agentic AI Specialization and Gartner BOAT MQ too old; GSA USAi expansion and ODI PFM report too old; DOJ "Super Intelligence" prosecutor guidance judged out of scope - corporate compliance, not govtech platform/vendor news).
+- Survived filtering: 4 items (DIFC Courts CourtX w/ Microsoft - eJustice; Clio Bench judiciary AI - eJustice; UK DWP AI-enabled cyberattack -> new AI Cabinet Committee - Social Protection/security; HUD HUGS AI grants platform - PFM/M&E oversight).
+- Outcome: digest sent (4 items).
+- Slack webhook response: HTTP 200, body "ok" - success.
+- Errors: none.

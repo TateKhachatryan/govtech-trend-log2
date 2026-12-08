@@ -110,3 +110,7 @@
 2026-12-07 | ServiceNow links AI agent governance Control Tower to AWS Bedrock AgentCore, incl. gov cloud | https://cxtoday.com/in-brief/servicenow-brings-real-time-ai-agent-governance-to-aws
 2026-12-07 | Agentic Defense Solutions and Carahsoft bring ARIA AI governance platform to US public sector | https://globenewswire.com/news-release/2026/12/01/3413339/0/en/agentic-defense-solutions-and-carahsoft-partner-to-bring-ai-governance-and-execution-platform-to-government-agencies.html
 2026-12-07 | World Bank/Korea MOIS/NIA launch GovTech AI Bootcamp in Seoul for PFM/civil-service AI roadmaps | https://www.worldbank.org/en/programs/govtech/govtech-bootcamp-for-ai-in-governance-and-public-administration
+2026-12-08 | DIFC Courts launches "CourtX" AI platform built with Microsoft | https://gazewire.com/technology-innovation/ai-and-automation/difc-courts-launches-courtx-ai-platform-with-microsoft-at-gitex-global
+2026-12-08 | Clio launches "Clio Bench," a judiciary-grade AI platform for judges and court staff | https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html
+2026-12-08 | UK PM Burnham creates new AI Cabinet Committee after AI-enabled DWP cyberattack | https://www.ukauthority.com/articles/pm-launches-new-ai-cabinet-committee-to-protect-uk-citizens
+2026-12-08 | HUD opens comment period on AI-powered grants management platform (HUGS) | https://fedscoop.com/hugs-housing-urban-development-ai-data-platform/
