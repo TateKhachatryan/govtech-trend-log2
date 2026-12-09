@@ -819,3 +819,12 @@
 - Outcome: digest sent (4 items).
 - Slack webhook response: HTTP 200, body "ok" - success.
 - Errors: none.
+
+## Run: 2026-12-09 (manual/interactive)
+- History existed (reported-history.md present) -> used normal 24-48h search window, not first-run 3-month window.
+- Searched: low-code/no-code govtech vendor news (Appian, Pega, OutSystems, UiPath, ServiceNow, Microsoft Power Platform), AI-in-gov features across eJustice/Social Protection/PFM/M&E, analyst commentary, and donor/dev-bank sources (World Bank, IMF, ADB, UN, EU), roughly last 24-48 hours.
+- Candidates found: ~20+ items surfaced across searches; most were duplicates of items already in reported-history.md (e.g. Clio Bench, DIFC CourtX, ServiceNow+AWS AgentCore, Pega PQC, HUD HUGS, UK AI Cabinet Committee, Appian control plane, IMF fiscal-policy paper from March 2026, CoE CDCJ tender from May 2026, Stimson Center report from Jan 2026, Indonesia Perlinsos Nov 12 announcement) or too generic/off-topic (AI chip export controls, Microsoft AI safety policy lobbying, Treasury intelligence-network AI RFI).
+- Survived filtering: 4 genuinely new items (Indonesia Perlinsos Digital official nationwide launch w/ facial recognition; Cambodia social protection platform expansion to 546 communes; UiPath Automation Suite 2.2610 agentic AI for self-hosted/gov; BEINCOURT CourtCapture AI edge platform for courts).
+- Outcome: digest sent (4 items).
+- Slack webhook response: HTTP 200, body "ok" (success).
+- Errors: none.
