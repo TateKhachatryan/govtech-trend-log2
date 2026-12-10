@@ -828,3 +828,12 @@
 - Outcome: digest sent (4 items).
 - Slack webhook response: HTTP 200, body "ok" (success).
 - Errors: none.
+
+## Run: 2026-12-10 (manual/interactive invocation)
+- History file existed (last prior entry 2026-12-09) -> used normal ~24-48h search window.
+- Searched: low-code/no-code govtech platform vendors (Appian, Pega, OutSystems, UiPath, ServiceNow, Microsoft Power Platform), AI/GenAI features in eJustice/Social Protection/PFM/M&E, donor sources (World Bank, ADB, UN, EU).
+- Candidates found: ~12-15 (many were recycled/already-reported stories: Samajik Sahayak/SAMAVESH, DIFC CourtX, GovTech Bootcamp Seoul, Pakistan Supreme Court AI follow-up, Appian investor-conference AI commentary, GSA USAi expansion).
+- Survived filtering: 4 new items (UiPath-S3NS sovereign cloud partnership; World Bank $880M Ukraine SPIRIT social protection project; Philippine Court of Appeals eCourt PH pilot; SAS/IDC "2027 Government AI" fraud report).
+- Outcome: digest sent (4 items).
+- Slack webhook response: HTTP 200, body "ok" -> success.
+- Errors: none.
