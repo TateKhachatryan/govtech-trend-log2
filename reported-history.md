@@ -122,3 +122,6 @@
 2026-12-10 | World Bank approves $880M "SPIRIT" project to overhaul Ukraine's social protection system | https://www.worldbank.org/en/news/press-release/2026/05/28/new-world-bank-project-will-help-transform-ukraines-social-protection-system
 2026-12-10 | Philippine Court of Appeals pilots eCourt PH digital case management system | https://sc.judiciary.gov.ph/court-of-appeals-begins-pilot-testing-of-ecourt-ph-for-digital-case-processing/
 2026-12-10 | SAS/IDC report warns 2027 will be a "moment of truth" for government AI fraud defenses | https://www.globenewswire.com/news-release/2026/12/08/3417614/0/en/2027-government-ai-s-moment-of-truth-as-fraudsters-circle-and-public-trust-is-on-the-line.html
+2026-12-11 | Dubai's Rental Disputes Centre launches "Fateen" AI case assistant for drafting judgments | https://gulfnews.com/business/gitex-2026-dubais-rental-court-gets-an-ai-assistant-called-fateen-1.500775881
+2026-12-11 | UNCTAD's 15th Debt Management Conference spotlights AI in public debt management | https://unctad.org/news/what-does-ai-mean-public-debt-management
+2026-12-11 | World Bank issues guidance note urging shared digital ID infrastructure across social protection, health, education | https://www.biometricupdate.com/202612/world-bank-urges-governments-to-share-digital-id-infrastructure-across-public-services
