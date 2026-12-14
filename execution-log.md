@@ -846,3 +846,12 @@
 - Outcome: digest sent (3 items).
 - Slack webhook response: HTTP 200, body "ok" (success).
 - Errors: none.
+
+=== Run: 2026-12-14 (manual/interactive run) ===
+History file existed; used normal ~24-72h search window (last prior entries dated 2026-12-11).
+Searched: low-code/no-code govtech platforms (Appian, Pega, OutSystems, Mendix, Power Platform, ServiceNow, Salesforce) and AI features across eJustice, Social Protection, PFM, M&E; plus donor/dev-bank sources (World Bank, ADB, UN/UNDP).
+Candidates found: ~15-20; several were duplicates/same-story as existing history (Indonesia Perlinsos Digital official launch, Salesforce Missionforce Foundry, ServiceNow AWS Bedrock governance, Ukraine SPIRIT project, Appian Wells Fargo TMT Summit commentary, OutSystems Agent Workbench GA - all previously reported or stale/2025-dated) and were filtered out.
+Survived filtering: 4 items (SSA AROS portal launch, USVI DOJ eProsecutor launch, UK Total Place 2.0 AI pilot, Microsoft Copilot Studio Dec release gov-cloud agent inventory default).
+Outcome: sent digest with 4 items.
+Slack webhook response: HTTP 200, body "ok" (success).
+Errors: none.

@@ -125,3 +125,7 @@
 2026-12-11 | Dubai's Rental Disputes Centre launches "Fateen" AI case assistant for drafting judgments | https://gulfnews.com/business/gitex-2026-dubais-rental-court-gets-an-ai-assistant-called-fateen-1.500775881
 2026-12-11 | UNCTAD's 15th Debt Management Conference spotlights AI in public debt management | https://unctad.org/news/what-does-ai-mean-public-debt-management
 2026-12-11 | World Bank issues guidance note urging shared digital ID infrastructure across social protection, health, education | https://www.biometricupdate.com/202612/world-bank-urges-governments-to-share-digital-id-infrastructure-across-public-services
+2026-12-14 | Social Security Administration launches AROS portal for appointed representatives | https://www.nextgov.com/digital-government/2026/12/ssa-launch-management-portal-claimants-appointed-representatives/417646/
+2026-12-14 | US Virgin Islands DOJ launches "eProsecutor" case management system | https://stcroixsource.com/2026/12/09/department-of-justice-launches-new-eprosecutor-case-management-system/
+2026-12-14 | UK launches "Total Place 2.0" AI pilot linking welfare/health/education data across five councils | https://www.info-gov.uk/artificial-intelligence/artificial-intelligence-news/government-unveils-total-place-2-0-scheme-with-ai-tools-pilot-to-help-councils-deliver-coordinated-services
+2026-12-14 | Microsoft Copilot Studio December release enables AI agent inventory by default in Government Cloud | https://learn.microsoft.com/en-us/power-platform/released-versions/copilotstudio/2026.6.3
