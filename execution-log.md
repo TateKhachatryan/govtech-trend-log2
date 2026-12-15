@@ -855,3 +855,12 @@ Survived filtering: 4 items (SSA AROS portal launch, USVI DOJ eProsecutor launch
 Outcome: sent digest with 4 items.
 Slack webhook response: HTTP 200, body "ok" (success).
 Errors: none.
+
+## Run: 2026-12-15 (manual/interactive invocation)
+- History file existed (last entry 2026-12-14) -> used normal 24-48h search window.
+- Searched: low-code/no-code govtech vendors (Appian, Pega, ServiceNow, Mendix, OutSystems, Microsoft Power Platform), AI features in eJustice/Social Protection/PFM/M&E, analyst reports (Gartner/Forrester), donor/dev-bank sources (World Bank, ADB, UNDP).
+- Candidate items found: ~10-12 (South Korea "AI for All" launch, DIFC CourtX, Clio Bench, BEINCOURT, Indonesia Perlinsos Digital, World Bank GovTech AI Bootcamp Seoul, Singapore GovTech/DeepMind scam detection, Salesforce $5.6B Army contract, Appian/Pega settlement, Nigeria gig-worker SP platform, Jordan Social Registry pilot).
+- Survived filtering: 1 (Jordan Social Registry pilot launch, Dec 10 2026) — all others were already in reported-history.md or confirmed to be stale (dates from Oct 2026-Jan 2026) upon verification.
+- Outcome: digest sent with 1 notable item.
+- Slack webhook response: success, HTTP 200, body "ok".
+- Errors: none.
