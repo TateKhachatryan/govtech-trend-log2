@@ -864,3 +864,12 @@ Errors: none.
 - Outcome: digest sent with 1 notable item.
 - Slack webhook response: success, HTTP 200, body "ok".
 - Errors: none.
+
+## Run: 2026-12-16 (12:0x local)
+- History file existed; used normal ~24-48h search window.
+- Searched: low-code/no-code vendor news (Appian, Pega, OutSystems, Mendix, Power Platform, ServiceNow, Salesforce, UiPath), AI-in-govtech across eJustice/Social Protection/PFM/M&E, analyst reports, and donor/dev-bank sources (World Bank, ADB, EU, UN).
+- Candidates found: ~15+ (Mendix headless platform, Indonesia Perlinsos Digital full launch, Jordan Social Registry follow-up, Khyber Pakhtunkhwa IBR, ATO Smart Search, ServiceNow FedRAMP GA, Google Gemini for Government, Code for America/Anthropic SNAP tool, Sri Lanka ADB $98M loan, Pega post-quantum crypto, CEPEJ plenary, Treasury AI RFI, World Bank Better Data for Better Lives conference).
+- Survived filtering: 1 — most candidates were duplicates of already-reported stories (Indonesia, Jordan, Google Gemini for Gov, Sri Lanka ADB loan) or outside the 24-48h window (Khyber Pakhtunkhwa Dec 2025, ATO Dec 1, Code for America/Anthropic May 2026, Pega PQC Dec 8, CEPEJ Dec 3-4).
+- Outcome: digest sent with 1 item (Siemens Mendix headless agentic development platform launch, Dec 15 2026).
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none.

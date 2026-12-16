@@ -130,3 +130,4 @@
 2026-12-14 | UK launches "Total Place 2.0" AI pilot linking welfare/health/education data across five councils | https://www.info-gov.uk/artificial-intelligence/artificial-intelligence-news/government-unveils-total-place-2-0-scheme-with-ai-tools-pilot-to-help-councils-deliver-coordinated-services
 2026-12-14 | Microsoft Copilot Studio December release enables AI agent inventory by default in Government Cloud | https://learn.microsoft.com/en-us/power-platform/released-versions/copilotstudio/2026.6.3
 2026-12-15 | Jordan launches pilot of its first unified Social Registry | https://petra.gov.jo/en/news/social-development-ministry-unveils-pilot-of-jordan-social-registry
+2026-12-16 | Siemens Mendix launches headless agentic development platform | https://news.siemens.com/en-us/siemens-mendix-headless/
