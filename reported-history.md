@@ -131,3 +131,7 @@
 2026-12-14 | Microsoft Copilot Studio December release enables AI agent inventory by default in Government Cloud | https://learn.microsoft.com/en-us/power-platform/released-versions/copilotstudio/2026.6.3
 2026-12-15 | Jordan launches pilot of its first unified Social Registry | https://petra.gov.jo/en/news/social-development-ministry-unveils-pilot-of-jordan-social-registry
 2026-12-16 | Siemens Mendix launches headless agentic development platform | https://news.siemens.com/en-us/siemens-mendix-headless/
+2026-12-18 | UK senior judiciary publishes formal guidance on AI use by litigants in person | https://www.judiciary.uk/guidance-and-resources/use-of-ai-in-courts-and-tribunals-by-people-without-legal-representation/
+2026-12-18 | Abu Dhabi's Family Care Authority launches AI-supported ICM 2.0 case management platform | https://www.wam.ae/en/article/17kgdny-family-care-authority-launches-upgraded-integrated
+2026-12-18 | ADB approves $22.1M in grants to modernize Samoa's budget and tax administration systems | https://islandsbusiness.com/news-break/adb-approves-22-1-million-in-grants-for-samoas-public-finance-reforms/
+2026-12-18 | GSA and State Department add AI-driven first-time passport applications to America.gov | https://www.nextgov.com/digital-government/2026/12/americagov-adds-first-time-passport-application-feature/417735/

@@ -873,3 +873,13 @@ Errors: none.
 - Outcome: digest sent with 1 item (Siemens Mendix headless agentic development platform launch, Dec 15 2026).
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none.
+
+## Run: 2026-12-18 12:02:52 +04
+- History check: reported-history.md existed (last entry 2026-12-16) -> used normal 24-48h search window.
+- Searched: low-code/no-code govtech platform news (Appian/Pega/OutSystems/Mendix/Power Platform/ServiceNow/UiPath), AI features in eJustice/Social Protection/PFM/M&E, donor/dev-bank sources (World Bank/ADB/UN), analyst commentary.
+- Candidates found: ~12-15 across searches; after filtering against history and relevance, 4 survived.
+- Outcome: Digest sent with 4 items (UK judiciary AI-litigant guidance; Abu Dhabi FCA ICM 2.0; ADB Samoa PFM grant; GSA/State Dept America.gov passport AI feature).
+- Slack webhook response: "ok", HTTP 200 (success).
+- reported-history.md updated with 4 new lines (2026-12-18).
+- Temp payload file /tmp/trend-slack-message.txt deleted after send.
+- Errors: none.
