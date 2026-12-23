@@ -892,3 +892,12 @@ Errors: none.
 - Outcome: sent digest (not "nothing notable").
 - Slack webhook response: HTTP 200, body "ok" (success).
 - Errors: none.
+
+## Run: 2026-12-23 (interactive/manual invocation)
+- History file existed (last entry 2026-12-22) → used normal 24-48h search window.
+- Searched: low-code/no-code govtech platform news (Appian, Pega, OutSystems, Mendix, Power Platform, ServiceNow, UiPath), AI-in-government features across eJustice/Social Protection/PFM/M&E, World Bank/UN/ADB/EU donor sources, analyst commentary.
+- Candidate items surfaced: ~12-15 (many duplicates of already-reported stories: Dubai Fateen, ServiceNow CVE, Microsoft Copilot for Government, UAE MoF GITEX tools, ADB Samoa grant, World Bank digital ID guidance — all already in reported-history.md). Also discarded several as too old (>48h, e.g. Indonesia Dec 10, South Korea tax AI Dec 15, Appian Control Plane Nov 17) or too tangential (courtroom AI controversy/opinion pieces, Burnham 10-year AI plan as too macro/not vertical-specific).
+- Survived filtering: 3 items (UK departments AI-agent clearance / eJustice governance; World Bank Senegal $490M PFM+Social Protection package; South Korea AI procurement review track / PFM-procurement).
+- Outcome: digest sent (3 items).
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none.

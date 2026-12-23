@@ -139,3 +139,6 @@
 2026-12-22 | Microsoft expands Copilot for Government to Teams across GCC/GCC-H/DoD with GPT-6.2 and Facilitator AI agent | https://techcommunity.microsoft.com/blog/publicsectorblog/copilot-for-government-model-update-personalized-responses-stronger-meetings-cle/4584205
 2026-12-22 | Critical RCE flaw (CVE-2026-138442, CVSS 9.3) found and exploited in ServiceNow's AI Platform | https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
 2026-12-22 | Casepoint launches AI-powered Congressional Response Solution for federal agencies | https://ediscoverytoday.com/2026/12/16/casepoint-launches-congressional-response-solution-to-help-federal-agencies-manage-oversight-requests/
+2026-12-23 | Seven UK government departments formally clear civil servants to use AI agents | https://ppc.land/seven-uk-departments-clear-civil-servants-to-use-ai-agents/
+2026-12-23 | World Bank approves ~$490M package tying PFM reform to social safety-net expansion in Senegal | https://www.devdiscourse.com/article/business/4024815-senegal-secures-490m-to-restore-economic-stability-and-expand-social-protection
+2026-12-23 | South Korea's procurement agency launches dedicated AI review track to fast-track AI products into government contracts | https://en.sedaily.com/society/2026/12/22/korea-launches-ai-review-track-to-speed-procurement-entry
