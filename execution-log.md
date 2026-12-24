@@ -901,3 +901,12 @@ Errors: none.
 - Outcome: digest sent (3 items).
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none.
+
+## Run: 2026-12-24 (invoked manually/interactively)
+- History file existed, so used normal 24-48h search window.
+- Searched: govtech case-management AI launches, low-code/no-code government platform news, social protection/digital registry AI, PFM/M&E AI, UN/World Bank/ADB tenders, and major low-code vendor (Pega/OutSystems/Appian/Mendix/ServiceNow/Power Platform) government AI announcements.
+- Candidates found: ~12 (Filevine/CFTC, CareCloud compliance platform, Casepoint Investigations, Japan Digital Agency AI guidebook, OPM "Grant" AI agent, Govra agentic AI platform, HMRC Cognizant/Atos low-code contracts, UNDP AIDA tool, World Bank Senegal $490M package, ServiceNow CVE KEV deadline, etc.)
+- After filtering (duplicates of already-reported items, stale/old announcements outside window, off-vertical/off-topic items like CareCloud healthcare compliance): 3 items survived.
+- Outcome: Sent digest with 3 items (CFTC/Filevine AI case management; Japan Digital Agency AI-driven-development guidebook; OPM "Grant" AI retirement-services voice agent).
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none.

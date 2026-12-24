@@ -142,3 +142,6 @@
 2026-12-23 | Seven UK government departments formally clear civil servants to use AI agents | https://ppc.land/seven-uk-departments-clear-civil-servants-to-use-ai-agents/
 2026-12-23 | World Bank approves ~$490M package tying PFM reform to social safety-net expansion in Senegal | https://www.devdiscourse.com/article/business/4024815-senegal-secures-490m-to-restore-economic-stability-and-expand-social-protection
 2026-12-23 | South Korea's procurement agency launches dedicated AI review track to fast-track AI products into government contracts | https://en.sedaily.com/society/2026/12/22/korea-launches-ai-review-track-to-speed-procurement-entry
+2026-12-24 | CFTC picks Filevine's LOIS AI to replace legacy legal case-management system | https://www.prnewswire.com/news-releases/us-commodity-futures-trading-commission-selects-filevines-ai-lois-to-modernize-its-legal-operations-and-become-the-hub-of-case-management-302974147.html
+2026-12-24 | Japan's Digital Agency publishes "Practical Guidebook for AI-Driven Development" for government systems | https://www.perthnews.com.au/en/articles/japan-ai-development-guide-government-systems
+2026-12-24 | OPM launches "Grant," an AI voice agent for federal retirement-benefits calls | https://federalnewsnetwork.com/artificial-intelligence/2026/12/opm-retirement-office-launches-ai-agent-to-ease-customer-service-challenges/
