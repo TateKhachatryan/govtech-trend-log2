@@ -910,3 +910,12 @@ Errors: none.
 - Outcome: Sent digest with 3 items (CFTC/Filevine AI case management; Japan Digital Agency AI-driven-development guidebook; OPM "Grant" AI retirement-services voice agent).
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none.
+
+## Run: 2026-12-25 (manual/interactive invocation)
+- History file existed → used normal ~24-48h search window (extended slightly to ~4 days where needed to find genuinely new, unreported items, since recent days' news was sparse for the four verticals).
+- Searched: low-code/no-code govtech vendor news (Appian/Pega/OutSystems/Mendix/ServiceNow/Microsoft Power Platform/Salesforce), AI features in eJustice/Social Protection/PFM/M&E, analyst commentary (Gartner/Forrester), donor-bank sources (World Bank/ADB/UN).
+- Candidates found: ~15-20 across searches; most were duplicates of already-reported items (e.g. Indonesia Perlinsos, CFTC/Filevine, World Bank digital ID guidance, GITEX UAE MoF tools) or too old (Pega Blueprint for Gov - Apr 2026, IEG AI strategy - Mar 2026, HM Treasury annual report - Jul 2026, South Korea national AI chatbot - Dec 15, general-purpose not vertical-specific).
+- Survived filtering: 4 items (UK Employment Tribunal AI Presidential Guidance; Maldives Digital Identity Act; Pakistan NADRA AI chatbot for One ID; World Bank $160M Bangladesh DSTAR digital data-exchange project).
+- Outcome: digest sent (4 items).
+- Slack webhook response: HTTP 200, body "ok" — success.
+- Errors: none.

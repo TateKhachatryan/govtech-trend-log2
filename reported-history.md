@@ -145,3 +145,7 @@
 2026-12-24 | CFTC picks Filevine's LOIS AI to replace legacy legal case-management system | https://www.prnewswire.com/news-releases/us-commodity-futures-trading-commission-selects-filevines-ai-lois-to-modernize-its-legal-operations-and-become-the-hub-of-case-management-302974147.html
 2026-12-24 | Japan's Digital Agency publishes "Practical Guidebook for AI-Driven Development" for government systems | https://www.perthnews.com.au/en/articles/japan-ai-development-guide-government-systems
 2026-12-24 | OPM launches "Grant," an AI voice agent for federal retirement-benefits calls | https://federalnewsnetwork.com/artificial-intelligence/2026/12/opm-retirement-office-launches-ai-agent-to-ease-customer-service-challenges/
+2026-12-25 | UK Employment Tribunals issue Presidential Guidance on AI use in proceedings | https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf
+2026-12-25 | Maldives ratifies its first Digital Identity Act | https://idtechwire.com/maldives-president-ratifies-voluntary-digital-identity-law/
+2026-12-25 | Pakistan's NADRA launches AI chatbot for One ID/succession-certificate services | https://dailytimes.com.pk/1601307/nadra-launches-ai-chatbot-for-one-id-services/
+2026-12-25 | World Bank approves $160M DSTAR project connecting 35 Bangladeshi govt agencies via secure data exchange | https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity
