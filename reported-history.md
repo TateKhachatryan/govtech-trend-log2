@@ -149,3 +149,6 @@
 2026-12-25 | Maldives ratifies its first Digital Identity Act | https://idtechwire.com/maldives-president-ratifies-voluntary-digital-identity-law/
 2026-12-25 | Pakistan's NADRA launches AI chatbot for One ID/succession-certificate services | https://dailytimes.com.pk/1601307/nadra-launches-ai-chatbot-for-one-id-services/
 2026-12-25 | World Bank approves $160M DSTAR project connecting 35 Bangladeshi govt agencies via secure data exchange | https://reliefweb.int/report/bangladesh/world-bank-helps-bangladesh-improve-health-emergency-preparedness-and-digital-connectivity
+2026-12-29 | Ukraine pilots AI-drafted court rulings for traffic cases | https://ukranews.com/en/news/1196171-the-government-has-endorsed-the-launch-of-an-ai-assistant-for-judges-handling-traffic-violation
+2026-12-29 | India launches "One Pensioner, One Portal" with AI voice access in 22 languages | https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/
+2026-12-29 | Zimbabwe completes nationwide judiciary digitalization with IECMS go-live Dec 31 | https://news.pindula.co.zw/2026/12/28/paper-filing-to-end-as-magistrates-court-goes-digital-on-31-december/

@@ -919,3 +919,12 @@ Errors: none.
 - Outcome: digest sent (4 items).
 - Slack webhook response: HTTP 200, body "ok" — success.
 - Errors: none.
+
+## Run: 2026-12-29 (manual/interactive trigger)
+- reported-history.md existed (last entries dated 2026-12-25) -> used normal ~24-48h window per instructions; in practice searched back a few extra days (~Dec 25-29) to cover the apparent gap since the last recorded run.
+- Searched: low-code/no-code govtech platform news; AI features across eJustice, Social Protection, PFM, M&E; vendor news (Appian, Pega, OutSystems, Mendix, ServiceNow, Power Platform, Salesforce); donor/dev-bank sources (World Bank, ADB, EU/UN tenders); analyst commentary (Gartner/Forrester).
+- Candidates found: ~15-18 across searches; most were duplicates of already-reported stories (Bangladesh DSTAR/World Bank package, Mendix headless beta, US unemployment-fraud AI attacks, UAE AI decree, Taiwan WiMaaS, India SAMAVESH chatbot) or outside the effective window (too old, already likely covered, or too far in the future/speculative).
+- Survived filtering: 3 items (Ukraine AI-drafted traffic court rulings pilot; India "One Pensioner, One Portal" AI pension portal; Zimbabwe IECMS nationwide judiciary digitalization go-live Dec 31).
+- Outcome: sent a 3-item digest to Slack.
+- Slack webhook response: HTTP 200, body "ok" (success).
+- Errors: none. Note: there is a gap in reported-history.md between 2026-12-25 and this run (no entries for 2026-12-26 to 2026-12-28), suggesting the scheduled cron run did not execute on those days (observed factually, not investigated further per scope rules).
